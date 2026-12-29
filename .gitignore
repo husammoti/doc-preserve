@@ -1,0 +1,27 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Input/output documents and images
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+output/
+
+# Environment and OS files
+.env
+.DS_Store

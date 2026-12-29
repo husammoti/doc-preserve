@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc-preserve"
+version = "1.0.0"
+description = "Local, privacy-first document photo/scan to editable Word (.docx) reconstructor with an anonymous structural skeleton privacy barrier."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "husammoti" }]
+requires-python = ">=3.9"
+keywords = ["ocr", "docx", "document-reconstruction", "privacy", "tesseract", "opencv"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business",
+    "Topic :: Text Processing :: General",
+]
+dependencies = [
+    "python-docx>=1.1.0",
+    "requests>=2.28.0",
+    "pillow>=10.0.0",
+    "numpy>=1.24.0",
+    "opencv-python-headless>=4.8.0",
+    "pytesseract>=0.3.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/husammoti/doc-preserve"
+Repository = "https://github.com/husammoti/doc-preserve"
+Issues = "https://github.com/husammoti/doc-preserve/issues"
+
+[project.scripts]
+doc-preserve = "cli:main"
+
+[tool.setuptools]
+py-modules = ["cli"]
+
+[tool.setuptools.packages.find]
+include = ["doc_preserve*"]
